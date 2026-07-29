@@ -25,13 +25,13 @@ arches:
     name: glibc-devel
     evr: 2.39-128.el10_2
     sourcerpm: glibc-2.39-128.el10_2.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/k/kernel-headers-6.12.0-211.39.1.el10_2.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/k/kernel-headers-6.12.0-211.40.1.el10_2.aarch64.rpm
     repoid: ubi-10-for-aarch64-appstream-rpms
-    size: 3641265
-    checksum: sha256:9e94084245426862152f3d917437c387cf846c63d50e8946ff12146096d7a0a9
+    size: 3643413
+    checksum: sha256:812acf4c0d3736824746352b64dcbb9ef8ac46593e1aeaca7fd3572a7157e910
     name: kernel-headers
-    evr: 6.12.0-211.39.1.el10_2
-    sourcerpm: kernel-6.12.0-211.39.1.el10_2.src.rpm
+    evr: 6.12.0-211.40.1.el10_2
+    sourcerpm: kernel-6.12.0-211.40.1.el10_2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/l/libasan-14.3.1-4.4.el10.aarch64.rpm
     repoid: ubi-10-for-aarch64-appstream-rpms
     size: 543502
@@ -274,13 +274,13 @@ arches:
     name: glibc-devel
     evr: 2.39-128.el10_2
     sourcerpm: glibc-2.39-128.el10_2.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/k/kernel-headers-6.12.0-211.39.1.el10_2.ppc64le.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/k/kernel-headers-6.12.0-211.40.1.el10_2.ppc64le.rpm
     repoid: ubi-10-for-ppc64le-appstream-rpms
-    size: 3660861
-    checksum: sha256:99e35f75bdee1fa49c3f67d7bdc2bb81c79d6c17003476bed34f45a4b6cac07a
+    size: 3662989
+    checksum: sha256:7630b20b7e38a668560212c5fee05a61916ad568e990a0c89f473fbc1baead9a
     name: kernel-headers
-    evr: 6.12.0-211.39.1.el10_2
-    sourcerpm: kernel-6.12.0-211.39.1.el10_2.src.rpm
+    evr: 6.12.0-211.40.1.el10_2
+    sourcerpm: kernel-6.12.0-211.40.1.el10_2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/l/libasan-14.3.1-4.4.el10.ppc64le.rpm
     repoid: ubi-10-for-ppc64le-appstream-rpms
     size: 552598
@@ -523,13 +523,13 @@ arches:
     name: glibc-devel
     evr: 2.39-128.el10_2
     sourcerpm: glibc-2.39-128.el10_2.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/k/kernel-headers-6.12.0-211.39.1.el10_2.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/k/kernel-headers-6.12.0-211.40.1.el10_2.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 3670541
-    checksum: sha256:c7f135cf67c417d9ef3c5082b01e000bac3fbb448f3ced36d706488f57db1494
+    size: 3672685
+    checksum: sha256:f6bf222d9fa704073729066287f7dc78d8bef1132e3571cc60ea2ff3bf75f4e4
     name: kernel-headers
-    evr: 6.12.0-211.39.1.el10_2
-    sourcerpm: kernel-6.12.0-211.39.1.el10_2.src.rpm
+    evr: 6.12.0-211.40.1.el10_2
+    sourcerpm: kernel-6.12.0-211.40.1.el10_2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/l/libasan-14.3.1-4.4.el10.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
     size: 573505
@@ -772,13 +772,13 @@ arches:
     name: glibc-devel
     evr: 2.39-128.el10_2
     sourcerpm: glibc-2.39-128.el10_2.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/k/kernel-headers-6.12.0-211.39.1.el10_2.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/k/kernel-headers-6.12.0-211.40.1.el10_2.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 3679481
-    checksum: sha256:b6d7290438889f8ec88274ed6f4df2dc3fb43dff5854fb9cd7fc7f73c2e0a592
+    size: 3681585
+    checksum: sha256:8f077be00b72a9dbea34376ed6349e4ea71334efe7ffc3fe664486dc51dc14b4
     name: kernel-headers
-    evr: 6.12.0-211.39.1.el10_2
-    sourcerpm: kernel-6.12.0-211.39.1.el10_2.src.rpm
+    evr: 6.12.0-211.40.1.el10_2
+    sourcerpm: kernel-6.12.0-211.40.1.el10_2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/l/libmpc-1.3.1-7.el10.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
     size: 75330
